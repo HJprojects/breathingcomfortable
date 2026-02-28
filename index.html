@@ -1,0 +1,49 @@
+<!-- Background video layer -->
+<div class="bg" aria-hidden="true">
+  <video id="bgVideoA" class="bg-video active" autoplay muted loop playsinline preload="auto"></video>
+  <video id="bgVideoB" class="bg-video" autoplay muted loop playsinline preload="auto"></video>
+
+  <div class="bg-overlay"></div>
+  <div class="bg-vignette"></div>
+</div>
+
+<div class="app">
+  <header class="top">
+    <div class="title">
+      <h1>Breathing Comfortable
+</h1>
+      <p>Flower field modes • soft breathing • gentle words</p>
+    </div>
+
+    <div class="modes" role="tablist" aria-label="Background modes">
+      <button class="chip active" type="button" data-mode="field1" role="tab" aria-selected="true">🌼 Flower</button>
+      <button class="chip" type="button" data-mode="field2" role="tab" aria-selected="false">🌿 Nature</button>
+      <button class="chip" type="button" data-mode="rain" role="tab" aria-selected="false">🌧️ Rain</button>
+    </div>
+  </header>
+
+  <main class="card">
+    <div class="breath">
+      <div class="breath-core" id="breathCore"></div>
+      <div class="breath-text" id="breathText">Inhale…</div>
+    </div>
+
+    <div class="message" id="message">You don’t have to fix everything right now.</div>
+
+    <div class="actions">
+      <button class="btn primary" id="momentBtn" type="button">I need a moment</button>
+      <button class="btn" id="newMsgBtn" type="button">New message</button>
+    </div>
+
+    <div class="footer">
+      <span class="status" id="status">Calm mode: Off</span>
+      <button class="tiny" id="calmToggle" type="button">🌙 Calm: Off</button>
+    </div>
+  </main>
+</div>
+
+<button id="musicToggle" class="music-btn">Music</button>
+
+<audio id="bgm" preload="auto" loop>
+  <source src="https://raw.githubusercontent.com/HJprojects/nature-bgm/main/99beats-water-fountain-healing-music-239455.mp3" type="audio/mpeg">
+</audio>
