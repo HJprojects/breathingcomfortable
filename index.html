@@ -1,49 +1,88 @@
-<!-- Background video layer -->
-<div class="bg" aria-hidden="true">
-  <video id="bgVideoA" class="bg-video active" autoplay muted loop playsinline preload="auto"></video>
-  <video id="bgVideoB" class="bg-video" autoplay muted loop playsinline preload="auto"></video>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Breathing Comfortable</title>
 
-  <div class="bg-overlay"></div>
-  <div class="bg-vignette"></div>
-</div>
+  <!-- CSS 연결 -->
+  <link rel="stylesheet" href="style.css" />
 
-<div class="app">
-  <header class="top">
-    <div class="title">
-      <h1>Breathing Comfortable
-</h1>
-      <p>Flower field modes • soft breathing • gentle words</p>
-    </div>
+  <!-- JS 연결 -->
+  <script src="script.js" defer></script>
+</head>
 
-    <div class="modes" role="tablist" aria-label="Background modes">
-      <button class="chip active" type="button" data-mode="field1" role="tab" aria-selected="true">🌼 Flower</button>
-      <button class="chip" type="button" data-mode="field2" role="tab" aria-selected="false">🌿 Nature</button>
-      <button class="chip" type="button" data-mode="rain" role="tab" aria-selected="false">🌧️ Rain</button>
-    </div>
-  </header>
+<body>
 
-  <main class="card">
-    <div class="breath">
-      <div class="breath-core" id="breathCore"></div>
-      <div class="breath-text" id="breathText">Inhale…</div>
-    </div>
+  <!-- Background video layer -->
+  <div class="bg" aria-hidden="true">
+    <video id="bgVideoA" class="bg-video active" autoplay muted loop playsinline preload="auto"></video>
+    <video id="bgVideoB" class="bg-video" autoplay muted loop playsinline preload="auto"></video>
 
-    <div class="message" id="message">You don’t have to fix everything right now.</div>
+    <div class="bg-overlay"></div>
+    <div class="bg-vignette"></div>
+  </div>
 
-    <div class="actions">
-      <button class="btn primary" id="momentBtn" type="button">I need a moment</button>
-      <button class="btn" id="newMsgBtn" type="button">New message</button>
-    </div>
+  <!-- App Container -->
+  <div class="app">
+    <header class="top">
+      <div class="title">
+        <h1>Breathing Comfortable</h1>
+        <p>Flower field modes • soft breathing • gentle words</p>
+      </div>
 
-    <div class="footer">
-      <span class="status" id="status">Calm mode: Off</span>
-      <button class="tiny" id="calmToggle" type="button">🌙 Calm: Off</button>
-    </div>
-  </main>
-</div>
+      <div class="modes" role="tablist" aria-label="Background modes">
+        <button class="chip active" type="button" data-mode="field1" role="tab" aria-selected="true">
+          🌼 Flower
+        </button>
+        <button class="chip" type="button" data-mode="field2" role="tab" aria-selected="false">
+          🌿 Nature
+        </button>
+        <button class="chip" type="button" data-mode="rain" role="tab" aria-selected="false">
+          🌧️ Rain
+        </button>
+      </div>
+    </header>
 
-<button id="musicToggle" class="music-btn">Music</button>
+    <main class="card">
+      <div class="breath">
+        <div class="breath-core" id="breathCore"></div>
+        <div class="breath-text" id="breathText">Inhale…</div>
+      </div>
 
-<audio id="bgm" preload="auto" loop>
-  <source src="https://raw.githubusercontent.com/HJprojects/nature-bgm/main/99beats-water-fountain-healing-music-239455.mp3" type="audio/mpeg">
-</audio>
+      <div class="message" id="message">
+        You don’t have to fix everything right now.
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="momentBtn" type="button">
+          I need a moment
+        </button>
+        <button class="btn" id="newMsgBtn" type="button">
+          New message
+        </button>
+      </div>
+
+      <div class="footer">
+        <span class="status" id="status">Calm mode: Off</span>
+        <button class="tiny" id="calmToggle" type="button">
+          🌙 Calm: Off
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <!-- Music Button -->
+  <button id="musicToggle" class="music-btn" type="button">
+    Music
+  </button>
+
+  <!-- Background Music -->
+  <audio id="bgm" preload="auto" loop>
+    <source 
+      src="https://raw.githubusercontent.com/HJprojects/nature-bgm/main/99beats-water-fountain-healing-music-239455.mp3" 
+      type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
